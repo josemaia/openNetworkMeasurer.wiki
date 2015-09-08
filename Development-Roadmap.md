@@ -25,7 +25,9 @@
 * Comment/organize code
 * Add a first-time setup
     * Opt-out of contributing with an ID
-
+* Deletion of already measured data
+    * After a period of time
+    * Manually
 #Future/Potential work
 ##Client
 * Replace WeatherUnderground
