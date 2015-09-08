@@ -40,6 +40,10 @@
 * Finishing the website
     * About page
 * Serving our own tiles
+* Additional maps
+    * Location of public hotspots
+* Changing the way Mozilla data is imported (one time-> iteratively)
+    * PostgreSQL's UPSERT (version 9.5)
 
 ##Both/Either
 * Categorize public/open Wi-Fis
