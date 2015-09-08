@@ -18,6 +18,7 @@
     * Deal with orientation changes more gracefully
     * Make the usage of nulls more consistent (e.g. location is stored as null when Location is turned off; some other values are stored as 0 instead!)
 * Add features
+    * Upload speed test (develop methodology for normal; just store the info for torrent)
     * Make speedtests saved in the database
     * Send speedtests to the server
     * Allow measurements without user input
@@ -32,6 +33,7 @@
 * Store more information from LTE (all the values instead of just one when doing the Reflection)
 * Reading from the Android settings
 * Displaying graphics for statistics
+* Test torrent-based speedtest in different networks and implement fallback
 
 ##Server
 * Multiple tile sizes
