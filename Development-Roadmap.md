@@ -28,6 +28,7 @@
 * Deletion of already measured data
     * After a period of time
     * Manually
+
 #Future/Potential work
 ##Client
 * Replace WeatherUnderground
